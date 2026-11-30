@@ -14,4 +14,4 @@ just test
 just bench-all
 
 # build the cli
-just build-cli
+just build-cli-ci
