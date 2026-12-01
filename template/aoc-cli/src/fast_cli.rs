@@ -1,5 +1,6 @@
 use std::env;
 
+use aoc_plumbing::Problem;
 // import_marker
 
 macro_rules! generate_cli {
