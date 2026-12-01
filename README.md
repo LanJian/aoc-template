@@ -14,7 +14,6 @@ generated code.
 Rather use python instead? That template is
 [here](https://github.com/mattcl/aoc-python-template)
 
-
 ## Prerequisites
 
 1. git
@@ -25,14 +24,14 @@ Rather use python instead? That template is
 \* On OSX and others, you may need to install cargo generate with the following
 (see [this issue](https://github.com/cargo-generate/cargo-generate/issues/1318)):
 
-```
+```text
 cargo install cargo-generate --features "vendored-openssl"
 ```
-
 
 ## Usage
 
 Generate the template using the following command and follow the prompts:
-```
-cargo generate -g https://github.com/mattcl/aoc-template.git
+
+```text
+cargo generate -g https://github.com/lanjian/aoc-template.git
 ```
