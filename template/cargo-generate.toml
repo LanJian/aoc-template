@@ -3,7 +3,7 @@
 # since we basically have a template that generates a template, we want to
 # not make substitutions in these files. The justfile is because it uses liquid
 # markers for var substitutions.
-exclude = ["justfile", "script", "template"]
+exclude = ["justfile", "script", "template", "aoc-cli/src/fast_cli.rs"]
 
 [placeholders.year]
 type = "string"
